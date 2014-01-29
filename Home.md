@@ -5,4 +5,4 @@
 
 脚本目录
 
-1.[下载Channel9字幕.ps1](Channel9字幕)
+1.[下载Channel9字幕.ps1](下载Channel9字幕)
