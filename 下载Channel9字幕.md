@@ -21,6 +21,6 @@
 关于格式说明
 
 下载之后的格式是WebVTT的，可以配合HTML5使用。对于其他播放器，可能需要转换成其他格式。
-可以通过 我写的转换脚本 [转换VTT到SRT.ps1](ConvertVTTtoSRT) 转换成SRT格式。
+可以通过 我写的转换脚本 [转换VTT到SRT.ps1](转换VTT到SRT) 转换成SRT格式。
 
 这个脚本也发布到这里 http://gallery.technet.microsoft.com/scriptcenter/Channel9-d2712395
