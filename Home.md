@@ -5,4 +5,6 @@
 
 脚本目录
 
-1.[下载Channel9字幕.ps1](下载Channel9字幕)
+1. [下载Channel9字幕.ps1](下载Channel9字幕)
+1. [转换VTT到SRT.ps1](转换VTT到SRT)
+1. 
